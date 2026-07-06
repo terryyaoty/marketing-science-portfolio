@@ -1,2 +1,2 @@
-# marketing-science-portfolio
+# customer-subscription-prediction
 Marketing Science Projects at UCL
